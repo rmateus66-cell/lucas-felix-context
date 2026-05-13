@@ -3,40 +3,39 @@ title: Index
 tags: ["index", "main"]
 ---
 
-# 📚 Contexto Lucas Felix - Índice
+# 📚 Lucas Felix - Contexto Consolidado
 
-Base de conhecimento consolidada de conversas e contextos.
+Base de conhecimento com 1.993 áudios transcritos + mensagens organizadas por **tema e data**.
 
-**Total de conversas:** 1.993 áudios transcritos + mensagens
-**Criado em:** 12/05/2026
+**Criado:** 12/05/2026
 
 ---
 
-## 📂 Temas Principais
+## 🎯 Temas (Clique para explorar)
 
 | Tema | Conversas | Link |
 |------|-----------|------|
-| Miscelânea | 1468 | [[Miscelânea]] |
-| Pessoal e Relacionamentos | 247 | [[Pessoal e Relacionamentos]] |
-| Projetos e Trabalho | 174 | [[Projetos e Trabalho]] |
-| Tecnologia e Inovação | 132 | [[Tecnologia e Inovação]] |
-| Ideias e Negócios | 116 | [[Ideias e Negócios]] |
-| Educação e Aprendizado | 66 | [[Educação e Aprendizado]] |
-| Finanças e Investimentos | 61 | [[Finanças e Investimentos]] |
-| Imóveis e Moradia | 14 | [[Imóveis e Moradia]] |
+| Miscelânea | 1468 | [[Miscelânea/_index]] |
+| Pessoal e Relacionamentos | 247 | [[Pessoal e Relacionamentos/_index]] |
+| Projetos e Trabalho | 174 | [[Projetos e Trabalho/_index]] |
+| Tecnologia e Inovação | 132 | [[Tecnologia e Inovação/_index]] |
+| Ideias e Negócios | 116 | [[Ideias e Negócios/_index]] |
+| Educação e Aprendizado | 66 | [[Educação e Aprendizado/_index]] |
+| Finanças e Investimentos | 61 | [[Finanças e Investimentos/_index]] |
+| Imóveis e Moradia | 14 | [[Imóveis e Moradia/_index]] |
 
 ---
 
-## 🎯 Como Usar
+## 📊 Como Usar
 
-1. **Navegue por tema** - Cada tema tem seu próprio arquivo
-2. **Use backlinks** - Clique nos links para explorar temas relacionados
-3. **Busque conteúdo** - Use Ctrl+Shift+F (ou Cmd+Shift+F) pra buscar texto
-4. **Tags** - Use as tags pra filtrar por categoria
+1. **Navegue por tema** - Clique no link de cada tema
+2. **Escolha uma data** - Cada data tem suas conversas
+3. **Use backlinks** - Explore temas relacionados
+4. **Busque** - Ctrl+Shift+F pra buscar texto
 
 ---
 
-## 📊 Estatísticas
+## 📈 Estatísticas
 
 - **Miscelânea**: 1468 (64.4%)
 - **Pessoal e Relacionamentos**: 247 (10.8%)

@@ -1,71 +1,43 @@
 # 🧠 Lucas Felix - Contexto Consolidado
 
-Base de conhecimento pessoal com transcrições de áudios e mensagens organizadas por tema.
+Base de conhecimento pessoal com todas as conversas organizadas por **tema e data**.
 
-## 📊 O que tem aqui
+## 📊 Conteúdo
 
-- **1.993 áudios transcritos** usando AssemblyAI
-- **33 arquivos de mensagens** de texto
+- **1.993 áudios** transcritos com AssemblyAI
+- **33 arquivos** de mensagens de texto
 - **8 temas principais** identificados automaticamente
-- **Estrutura Obsidian** pronta pra usar
+- **Estrutura:** Tema → Data → Conversas
 
 ## 📂 Temas
 
-- **Miscelânea** (1468 conversas)
-- **Pessoal e Relacionamentos** (247 conversas)
-- **Projetos e Trabalho** (174 conversas)
-- **Tecnologia e Inovação** (132 conversas)
-- **Ideias e Negócios** (116 conversas)
-- **Educação e Aprendizado** (66 conversas)
-- **Finanças e Investimentos** (61 conversas)
-- **Imóveis e Moradia** (14 conversas)
+1. **Projetos e Trabalho** - Desenvolvimento, equipes, sprints
+2. **Ideias e Negócios** - Oportunidades, estratégias, modelos
+3. **Pessoal e Relacionamentos** - Conversas pessoais e sociais
+4. **Finanças e Investimentos** - Financeiro, rentabilidade
+5. **Tecnologia e Inovação** - IA, desenvolvimento tech
+6. **Educação e Aprendizado** - Cursos, conhecimento, skills
+7. **Imóveis e Moradia** - Casas, aluguel, imobiliário
+8. **Miscelânea** - Conversas diversas
 
 ## 🚀 Como Usar
 
 ### No Obsidian
-1. Clique em "Open folder as vault"
-2. Selecione a pasta `Lucas-Felix-Context`
-3. Explore os temas e use os backlinks
+1. Abra Obsidian
+2. "Open folder as vault"
+3. Selecione esta pasta
+4. Explore pelos temas!
 
 ### No GitHub
-- Leia o INDEX.md para começar
-- Navegue pelos temas
-- Use a busca para encontrar conteúdo específico
+- Leia INDEX.md
+- Navegue por tema/data
+- Use busca (Ctrl+F)
 
-## 📅 Período de Conversas
+## 📅 Período
 
-Conversas de Novembro 2025 até Maio 2026
-
-## 🛠️ Ferramentas Usadas
-
-- **AssemblyAI** - Transcrição de áudios
-- **Python** - Análise e organização automática
-- **Obsidian** - Gerenciamento da base de conhecimento
-- **Git + GitHub** - Versionamento e compartilhamento
-
-## 📝 Estrutura
-
-```
-Lucas-Felix-Context/
-├── INDEX.md
-├── Projetos e Trabalho/
-├── Ideias e Negócios/
-├── Pessoal e Relacionamentos/
-├── Finanças e Investimentos/
-├── Tecnologia e Inovação/
-├── Educação e Aprendizado/
-├── Imóveis e Moradia/
-└── Miscelânea/
-```
-
-## ⚡ Criado Automaticamente
-
-Este vault foi gerado automaticamente analisando:
-- Transcrições de áudios do WhatsApp
-- Mensagens de texto exportadas
-- Conversas consolidadas de 6+ meses
+Conversas de Novembro/2025 até Maio/2026
 
 ---
 
-**Última atualização:** 12/05/2026 21:30
+**Última atualização:** 12/05/2026 21:37
 
